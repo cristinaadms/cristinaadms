@@ -6,7 +6,7 @@
 
 <!-- ============================== CONNECT ============================== -->
 <p align="center">
-  <a href="[https://www.linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/cristina-moura-a2a94a266/)"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA" /></a>
+  <a href="https://www.linkedin.com/in/cristina-moura-a2a94a266/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=A78BFA" /></a>
   <a href="mailto:cristinadms07@hotmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=maildotru&logoColor=A78BFA" /></a>
 </p>
 
