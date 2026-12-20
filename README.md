@@ -21,8 +21,6 @@ I have coordinated multiple projects and teams in parallel across a tech junior 
 
 I have a consultative, conciliatory profile: I bridge technical teams, partners and decision-makers, aligning expectations and unblocking deliveries. My background in software development and data analysis helps me speak the team's language and make decisions guided by indicators.
 
-> *"Fall in love with the problem, not the solution."*
-
 ---
 
 <!-- ============================== WHAT I DO ============================== -->
